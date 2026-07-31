@@ -1,16 +1,36 @@
-## Hi there 👋
+# ZipFirmware
 
-<!--
-**zipfirmware/zipfirmware** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to **ZipFirmware**, a platform dedicated to Samsung firmware resources, device specifications, CSC information, and flashing guides.
 
-Here are some ideas to get you started:
+## 🌐 Official Website
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://zipfirmware.com
+
+## 📱 What You Can Find
+
+- Samsung Firmware Downloads
+- Device Specifications
+- CSC Database
+- Build Number Information
+- Odin Flashing Guides
+- Combination Files
+- FRP Files
+- Firmware Archive
+
+## Popular Resources
+
+- Samsung Firmware Downloads
+- Samsung CSC Codes
+- Samsung Build Numbers
+- Odin Flash Tool Guides
+- Samsung Device Database
+
+## Connect
+
+Website:
+https://zipfirmware.com
+
+Blog:
+https://zipfirmware.com/blog
+
+Thank you for visiting ZipFirmware.
